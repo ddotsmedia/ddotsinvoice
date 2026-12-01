@@ -11,6 +11,6 @@
     "test": "echo no-tests"
   },
   "dependencies": {
-    "zod": "3"
+    "zod": "4"
   }
 }
