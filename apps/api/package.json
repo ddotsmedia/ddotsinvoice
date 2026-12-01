@@ -44,7 +44,7 @@
     "postgres": "^4.1.0",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.2",
-    "zod": "3"
+    "zod": "4"
   },
   "devDependencies": {
     "@nestjs/cli": "^12.0.12",
